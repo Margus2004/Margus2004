@@ -1,16 +1,34 @@
-## Hi there 👋
-
-<!--
-**Margus2004/Margus2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hi, I'm Margarita Usoltceva!
+## About Me
+- 3rd-year B.Sc.Mathematics student with 2-year-long B.Sc.Chemistry background
+- Searching for a job in Data Analytics, Data Science, Optimization or Mathematical Modelling, whenever possible applied to Psychology or Natural Sciences
+## Tech Stack
+### Programming Languages
+- Python
+- C++
+### Data Science & Visualization
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+### Microsoft Office
+- Excel (including Python in Excel & Openpyxl)
+- Word
+- Powerpoint
+### Typesetting systems
+- LaTeX
+- Canva
+## Mathematics
+Many-sided studies with running Bachelor's Thesis in Algebraic Geometry
+### Courses
+- Analysis I-III
+- Algorithmics I-II
+- Graph Theory & Algorithmics
+- Algebra: Linear Algebra I-II, Group Theory, Commutative Algebra, Algebraic Geometry
+- Probability Theory
+## Chemisrty
+### Courses
+- Inorganic Chemistry
+- Organic Chemistry
+- Physical Chemistry
+- Theoretical Chemistry
