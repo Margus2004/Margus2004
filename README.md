@@ -22,7 +22,7 @@
 Many-sided studies with running Bachelor's Thesis in Algebraic Geometry
 ### Courses
 - Analysis I-III
-- Algorithmics I-II
+- Algorithmical Mathematics I-II
 - Graph Theory & Algorithmics
 - Algebra: Linear Algebra I-II, Group Theory, Commutative Algebra, Algebraic Geometry
 - Probability Theory
